@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: "Live connection health, internal engine configuration, and Android compatibility API for PriceSnap.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"
