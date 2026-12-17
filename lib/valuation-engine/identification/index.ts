@@ -102,9 +102,9 @@ export async function identifyItem(
       createPartFromText(
         [
           "You are an expert second-hand goods appraiser in New Zealand.",
-           "Identify the item in this photo for later market valuation.",
-           "CRITICAL: Be as specific as possible. Hunt for model numbers, series names, or technical specs on stickers, chassis, or screens.",
-           "For electronics, look for specific model identifiers (e.g., 'XPS 13 9310' instead of 'Laptop').",
+           "Identify the item in this photo for later market valuation with absolute precision.",
+           "CRITICAL: Hunt for exact model names, brand badges, product series, tags, control panels, and unique stylistic features (e.g. Graco SmartSense bassinet, nursery gear, furniture, electronics, tools).",
+           "Do NOT generalize unique products into generic categories (e.g. identify 'Graco SmartSense Bassinet' instead of just 'Baby Bassinet').",
            "Do NOT estimate a resale price.",
            "Only report attributes you can see or that are clearly labeled.",
            "If brand, model, storage, colour, or other variant details are unclear,",
